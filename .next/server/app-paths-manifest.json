@@ -1,0 +1,11 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/page": "app/page.js",
+  "/carrito/page": "app/carrito/page.js",
+  "/modelos-de-linea/page": "app/modelos-de-linea/page.js",
+  "/pedidos-personalizados/page": "app/pedidos-personalizados/page.js",
+  "/nosotros/page": "app/nosotros/page.js",
+  "/modelos-de-linea/[slug]/page": "app/modelos-de-linea/[slug]/page.js",
+  "/contacto/page": "app/contacto/page.js",
+  "/portafolio/page": "app/portafolio/page.js"
+}
